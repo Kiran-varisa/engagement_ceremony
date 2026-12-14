@@ -633,7 +633,7 @@
             toast.classList.add('translate-y-20', 'opacity-0');
         }
 
-        // 4. BACKGROUND SONG: "jeansa" WITH AUTOPLAY + FIRST-INTERACTION UNLOCK
+        // 4. BACKGROUND SONG: "jeans" WITH AUTOPLAY + FIRST-INTERACTION UNLOCK
         const bgAudio = document.getElementById('bgSong');
         bgAudio.volume = 0.6;
         let isAudioPlaying = false;
@@ -663,7 +663,7 @@
                 await bgAudio.play();
                 setMusicUI(true);
                 if (showPlayingToast) {
-                    showToast("Playing jeansa ♪", 2500);
+                    showToast("Playing Song ♪", 2500);
                 } else {
                     hideToast();
                 }
@@ -693,7 +693,7 @@
         function setupAutoplay() {
             startSong(false).then((started) => {
                 if (!started) {
-                    showToast("Tap anywhere to play jeansa ♪", 6000);
+                    showToast("Tap anywhere to play Song ♪", 6000);
 
                     const unlockEvents = ['pointerdown', 'touchstart', 'click', 'keydown', 'scroll'];
                     const unlockAudio = async () => {
