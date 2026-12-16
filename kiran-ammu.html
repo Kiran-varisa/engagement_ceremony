@@ -6,19 +6,19 @@
     <title>Engagement &amp; Ring Ceremony | Kiran &amp; Amulya</title>
     <meta property="og:title" content="Engagement & Ring Ceremony | Kiran & Amulya" />
     <meta property="og:description" content="You are cordially invited to celebrate the Engagement & Ring Ceremony of Kiran & Amulya on December 19, 2026." />
-    <meta property="og:image" content="https://kiran-varisa.github.io/kiran_ammu/kiran_ammu_preview.jpg" />
-    <meta property="og:url" content="https://kiran-varisa.github.io/kiran_ammu/ammu%26kiran.html" />
+    <meta property="og:image" content="https://Amulya-varisa.github.io/engagement_ceremony/Amulya_ammu_preview.jpg" />
+    <meta property="og:url" content="https://Amulya-varisa.github.io/engagement_ceremony/ammu-Amulya.html" />
     <meta property="og:type" content="website" />
+
     <!-- Tailwind CSS CDN -->
     <script src="https://cdn.tailwindcss.com"></script>
     <!-- Google Fonts: Cormorant Garamond & Plus Jakarta Sans -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-    <!-- Tone.js for soft celebratory acoustic ambiance -->
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/tone/14.8.49/Tone.js"></script>
 
     <script>
+        // Configure custom burgundy, rosewood, and champagne-gold theme tokens for Tailwind
         tailwind.config = {
             theme: {
                 extend: {
@@ -60,6 +60,7 @@
     </script>
 
     <style>
+        /* Base page styling and subtle dot pattern */
         body {
             background-color: #FBF8F3;
             color: #2D2226;
@@ -113,8 +114,8 @@
 
             <!-- Quick Controls: Music + Share -->
             <div class="flex items-center gap-2">
-                <!-- Music Ambiance Button -->
-                <button id="musicToggleBtn" onclick="toggleBackgroundMusic()" class="flex items-center gap-2 bg-white/85 backdrop-blur-md px-3.5 py-2 rounded-full shadow-md border border-gold-300/60 text-xs font-medium text-burgundy-800 hover:bg-gold-50 transition" title="Play auspicious morning melodies">
+                <!-- Music Toggle Button -->
+                <button id="musicToggleBtn" onclick="toggleBackgroundMusic()" class="flex items-center gap-2 bg-white/85 backdrop-blur-md px-3.5 py-2 rounded-full shadow-md border border-gold-300/60 text-xs font-medium text-burgundy-800 hover:bg-gold-50 transition" title="Play or pause invitation song">
                     <svg id="musicIconOn" class="w-4 h-4 text-gold-600 hidden animate-pulse" fill="currentColor" viewBox="0 0 24 24">
                         <path d="M12 3v10.55c-.59-.34-1.27-.55-2-.55-2.21 0-4 1.79-4 4s1.79 4 4 4 4-1.79 4-4V7h4V3h-6z"/>
                     </svg>
@@ -150,14 +151,14 @@
                 <span class="text-gold-600 text-sm">✦</span>
             </div>
 
-            <p class="font-serif italic text-2xl md:text-3xl text-stone-600 mb-2">
-                We're Getting Engaged!
+            <p class="font-serif italic text-3xl sm:text-4xl md:text-5xl text-burgundy-800 mb-3">
+                Varisa's Engagement Ceremony
             </p>
 
             <!-- Couple Portrait -->
             <div class="my-6 flex justify-center">
                 <div class="w-44 h-44 sm:w-52 sm:h-52 rounded-full overflow-hidden border-4 border-gold-300/80 shadow-luxury bg-white/80">
-                    <img src="kiran_ammu.png" alt="Kiran and Amulya" class="w-full h-full object-cover object-top">
+                    <img src="Amulya_ammu.png" onerror="this.onerror=null;this.src='https://placehold.co/400x400/FDF2F4/3D0A19?text=A+%26+K';" alt="Kiran and Amulya" class="w-full h-full object-cover object-top">
                 </div>
             </div>
 
@@ -180,7 +181,7 @@
                     <svg class="w-4 h-4 text-gold-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
                     <span>08:00 AM Onwards</span>
                 </div>
-                <a href="https://www.google.com/maps/place/?q=place_id:ChIJc5CCq8cVPDoR-o3l7LBcLdk" target="_blank" rel="noopener noreferrer" class="flex items-center gap-2 bg-white/80 backdrop-blur-md px-4 py-2.5 rounded-2xl border border-gold-200 shadow-sm hover:border-gold-400 hover:bg-gold-50/50 transition">
+                <a href="https://www.google.com/maps/search/?api=1&query=Anandamayi+Convention+Hall+Mill+Junction+80+Feet+Rd+Arasavilli+Srikakulam+532001" target="_blank" rel="noopener noreferrer" class="flex items-center gap-2 bg-white/80 backdrop-blur-md px-4 py-2.5 rounded-2xl border border-gold-200 shadow-sm hover:border-gold-400 hover:bg-gold-50/50 transition">
                     <svg class="w-4 h-4 text-gold-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
                     <span>Anandamayi Convention Hall, Srikakulam</span>
                 </a>
@@ -255,7 +256,7 @@
             </div>
 
             <div class="relative border-l-2 border-gold-300/60 ml-4 md:ml-32 space-y-10 pl-6 md:pl-10">
-                <!-- 07:00 AM -->
+                <!-- 08:00 AM -->
                 <div class="relative group">
                     <div class="absolute -left-[31px] md:-left-[47px] top-1.5 w-6 h-6 rounded-full bg-white border-2 border-gold-500 flex items-center justify-center group-hover:scale-125 transition-transform shadow-md">
                         <div class="w-2 h-2 rounded-full bg-burgundy-800"></div>
@@ -276,17 +277,17 @@
                     </div>
                 </div>
 
-                <!-- 08:00 AM: Sacred Ring Exchange (Muhurtham) -->
+                <!-- 10:00 AM: Sacred Ring Exchange (Muhurtham) -->
                 <div class="relative group">
                     <div class="absolute -left-[31px] md:-left-[47px] top-1.5 w-6 h-6 rounded-full bg-gold-400 border-2 border-white ring-2 ring-gold-500 flex items-center justify-center group-hover:scale-125 transition-transform shadow-md">
                         <span class="text-[10px] text-burgundy-900 font-bold">💍</span>
                     </div>
                     <div class="hidden md:block absolute -left-36 top-1 text-right w-24">
-                        <span class="text-sm font-bold text-burgundy-900 block">10:30 AM</span>
+                        <span class="text-sm font-bold text-burgundy-900 block">10:00 AM</span>
                         <span class="text-xs text-stone-500 font-semibold text-gold-700">Muhurtham</span>
                     </div>
                     <div class="bg-gradient-to-br from-white via-gold-50/50 to-white p-6 rounded-2xl border-2 border-gold-300 shadow-luxury transition-all">
-                        <span class="md:hidden text-xs font-semibold text-gold-700 uppercase tracking-wider block mb-1">10:30:00 AM &bull; Muhurtham</span>
+                        <span class="md:hidden text-xs font-semibold text-gold-700 uppercase tracking-wider block mb-1">10:00 AM &bull; Muhurtham</span>
                         <h3 class="font-serif text-2xl text-burgundy-900 font-semibold mb-1 flex items-center gap-2">
                             <span>The Sacred Ring Exchange Ceremony</span>
                             <span class="text-xs font-sans px-2.5 py-0.5 rounded-full bg-burgundy-700 text-white font-normal">Main Stage</span>
@@ -297,7 +298,7 @@
                     </div>
                 </div>
 
-                <!-- 11:00 AM: Family Blessings & Photography -->
+                <!-- 11:30 AM: Family Blessings & Photography -->
                 <div class="relative group">
                     <div class="absolute -left-[31px] md:-left-[47px] top-1.5 w-6 h-6 rounded-full bg-white border-2 border-gold-500 flex items-center justify-center group-hover:scale-125 transition-transform shadow-md">
                         <div class="w-2 h-2 rounded-full bg-burgundy-800"></div>
@@ -380,7 +381,7 @@
 
                 <!-- Map & Copy Buttons -->
                 <div class="flex flex-col sm:flex-row items-center justify-center gap-3 max-w-md mx-auto">
-                    <a href="https://www.google.com/maps/place/?q=place_id:ChIJc5CCq8cVPDoR-o3l7LBcLdk" target="_blank" rel="noopener noreferrer" class="w-full sm:w-auto px-6 py-3.5 rounded-full bg-burgundy-900 hover:bg-burgundy-800 text-white font-medium text-sm transition-all shadow-md hover:shadow-gold-glow flex items-center justify-center gap-2">
+                    <a href="https://www.google.com/maps/search/?api=1&query=Anandamayi+Convention+Hall+Mill+Junction+80+Feet+Rd+Arasavilli+Srikakulam+532001" target="_blank" rel="noopener noreferrer" class="w-full sm:w-auto px-6 py-3.5 rounded-full bg-burgundy-900 hover:bg-burgundy-800 text-white font-medium text-sm transition-all shadow-md hover:shadow-gold-glow flex items-center justify-center gap-2">
                         <svg class="w-4 h-4 text-gold-300" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
                         <span>Open in Google Maps</span>
                     </a>
@@ -441,7 +442,7 @@
             </div>
             <h4 class="font-serif text-2xl text-burgundy-900 mb-1">Save the Date</h4>
             <p class="text-stone-500 text-xs mb-6">Choose your preferred calendar</p>
-            
+
             <div class="space-y-3">
                 <a id="googleCalLink" target="_blank" rel="noopener noreferrer" class="flex items-center justify-center gap-2 w-full py-3 px-4 rounded-xl bg-burgundy-900 text-white font-medium text-xs hover:bg-burgundy-800 transition">
                     <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.372 0 0 5.373 0 12s5.372 12 12 12c6.627 0 12-5.373 12-12S18.627 0 12 0zm5.894 8.221l-1.97 9.28c-.145.658-.537.818-1.084.508l-3-2.21-1.446 1.394c-.14.18-.357.295-.6.295-.002 0-.003 0-.005 0l.213-3.054 5.56-5.022c.24-.213-.054-.334-.373-.121l-6.869 4.326-2.96-.924c-.643-.204-.657-.643.136-.953l11.57-4.458c.536-.196 1.006.128.832.955z"/></svg>
@@ -463,6 +464,9 @@
         </div>
     </div>
 
+    <!-- HTML5 AUDIO ELEMENT FOR BACKGROUND SONG -->
+    <audio id="bgSong" src="Jeans Movie Bgm Flute-Downringtone.com.mp3" preload="auto" loop playsinline></audio>
+
     <!-- JAVASCRIPT LOGIC -->
     <script>
         // TARGET DATE: Saturday, December 19, 2026 at 08:00 AM IST
@@ -470,26 +474,30 @@
 
         // 1. COUNTDOWN TIMER
         function updateCountdown() {
-            const now = new Date().getTime();
-            const distance = ceremonyDate - now;
+            try {
+                const now = new Date().getTime();
+                const distance = ceremonyDate - now;
 
-            if (distance < 0) {
-                document.getElementById('days').innerText = "00";
-                document.getElementById('hours').innerText = "00";
-                document.getElementById('minutes').innerText = "00";
-                document.getElementById('seconds').innerText = "00";
-                return;
+                if (distance < 0) {
+                    document.getElementById('days').innerText = "00";
+                    document.getElementById('hours').innerText = "00";
+                    document.getElementById('minutes').innerText = "00";
+                    document.getElementById('seconds').innerText = "00";
+                    return;
+                }
+
+                const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+                const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+                const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+                const seconds = Math.floor((distance % (1000 * 60)) / 1000);
+
+                document.getElementById('days').innerText = String(days).padStart(2, '0');
+                document.getElementById('hours').innerText = String(hours).padStart(2, '0');
+                document.getElementById('minutes').innerText = String(minutes).padStart(2, '0');
+                document.getElementById('seconds').innerText = String(seconds).padStart(2, '0');
+            } catch (err) {
+                console.error("Countdown update error:", err);
             }
-
-            const days = Math.floor(distance / (1000 * 60 * 60 * 24));
-            const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
-            const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
-            const seconds = Math.floor((distance % (1000 * 60)) / 1000);
-
-            document.getElementById('days').innerText = String(days).padStart(2, '0');
-            document.getElementById('hours').innerText = String(hours).padStart(2, '0');
-            document.getElementById('minutes').innerText = String(minutes).padStart(2, '0');
-            document.getElementById('seconds').innerText = String(seconds).padStart(2, '0');
         }
         setInterval(updateCountdown, 1000);
         updateCountdown();
@@ -529,7 +537,7 @@
                 'VERSION:2.0',
                 'PRODID:-//Kiran & Amulya//Engagement Ceremony//EN',
                 'BEGIN:VEVENT',
-                'UID:kiran-amulya-engagement-2026@celebration.wedding',
+                'UID:Kiran-Amulya-engagement-2026@celebration.wedding',
                 'DTSTAMP:20261219T000000Z',
                 'DTSTART:20261219T023000Z',
                 'DTEND:20261219T083000Z',
@@ -554,7 +562,7 @@
 
         // 3. SHARING & CLIPBOARD
         function copyVenueAddress() {
-            const text = "Anandamayi Convention Hall, Srikakulam (https://www.google.com/maps/place/?q=place_id:ChIJc5CCq8cVPDoR-o3l7LBcLdk)";
+            const text = "Anandamayi Convention Hall, Srikakulam (https://www.google.com/maps/search/?api=1&query=Anandamayi+Convention+Hall+Mill+Junction+80+Feet+Rd+Arasavilli+Srikakulam+532001)";
             copyTextToClipboard(text);
             const label = document.getElementById('copyAddrLabel');
             label.innerText = "Copied!";
@@ -605,76 +613,103 @@
             }
         }
 
-        function showToast(message) {
+        let toastTimeout;
+        function showToast(message, duration = 3000) {
             const toast = document.getElementById('toastNotification');
             const msgEl = document.getElementById('toastMsg');
             msgEl.innerText = message;
             toast.classList.remove('translate-y-20', 'opacity-0');
             toast.classList.add('translate-y-0', 'opacity-100');
-            setTimeout(() => {
+            clearTimeout(toastTimeout);
+            toastTimeout = setTimeout(() => {
                 toast.classList.remove('translate-y-0', 'opacity-100');
                 toast.classList.add('translate-y-20', 'opacity-0');
-            }, 3000);
+            }, duration);
         }
 
-        // 4. BACKGROUND MELODY (TONE.JS)
-        let isAudioPlaying = false;
-        let synth = null;
-        let melodyLoop = null;
+        function hideToast() {
+            const toast = document.getElementById('toastNotification');
+            toast.classList.remove('translate-y-0', 'opacity-100');
+            toast.classList.add('translate-y-20', 'opacity-0');
+        }
 
-        async function toggleBackgroundMusic() {
+        // 4. BACKGROUND SONG: "jeans" WITH AUTOPLAY + FIRST-INTERACTION UNLOCK
+        const bgAudio = document.getElementById('bgSong');
+        bgAudio.volume = 0.6;
+        let isAudioPlaying = false;
+        let userPaused = false;
+
+        // Sync Music button icon and label with playback state
+        function setMusicUI(playing) {
             const iconOn = document.getElementById('musicIconOn');
             const iconOff = document.getElementById('musicIconOff');
             const label = document.getElementById('musicBtnLabel');
+            isAudioPlaying = playing;
 
-            if (!isAudioPlaying) {
-                try {
-                    await Tone.start();
-                    if (!synth) {
-                        synth = new Tone.PolySynth(Tone.Synth, {
-                            oscillator: { type: 'sine' },
-                            envelope: {
-                                attack: 0.05,
-                                decay: 1.2,
-                                sustain: 0.1,
-                                release: 1.8
-                            }
-                        }).toDestination();
-                        synth.volume.value = -18;
-
-                        const chords = [
-                            ["D4", "F#4", "A4", "C#5"],
-                            ["B3", "D4", "F#4", "A4"],
-                            ["G3", "B3", "D4", "F#4"],
-                            ["A3", "C#4", "E4", "A4"]
-                        ];
-
-                        let chordIndex = 0;
-                        melodyLoop = new Tone.Loop(time => {
-                            const chord = chords[chordIndex % chords.length];
-                            chord.forEach((note, i) => {
-                                synth.triggerAttackRelease(note, "4n", time + (i * 0.22));
-                            });
-                            chordIndex++;
-                        }, "2m").start(0);
-                    }
-
-                    Tone.Transport.start();
-                    isAudioPlaying = true;
-                    iconOn.classList.remove('hidden');
-                    iconOff.classList.add('hidden');
-                    label.innerText = "Playing";
-                    showToast("Playing morning celebratory chimes ♪");
-                } catch (e) {
-                    console.log("Audio not supported or blocked", e);
-                }
+            if (playing) {
+                iconOn.classList.remove('hidden');
+                iconOff.classList.add('hidden');
+                label.innerText = "Playing";
             } else {
-                Tone.Transport.stop();
-                isAudioPlaying = false;
                 iconOn.classList.add('hidden');
                 iconOff.classList.remove('hidden');
                 label.innerText = "Music";
             }
+        }
+
+        // Start playback safely and handle browser autoplay restrictions
+        async function startSong(showPlayingToast = false) {
+            try {
+                await bgAudio.play();
+                setMusicUI(true);
+                if (showPlayingToast) {
+                    showToast("Playing Song ♪", 2500);
+                } else {
+                    hideToast();
+                }
+                return true;
+            } catch (err) {
+                setMusicUI(false);
+                return false;
+            }
+        }
+
+        // Toggle play/pause when clicking the header Music button
+        async function toggleBackgroundMusic() {
+            if (!isAudioPlaying) {
+                userPaused = false;
+                const started = await startSong(true);
+                if (!started) {
+                    showToast("Ensure song is in the same folder and tap Music again.");
+                }
+            } else {
+                userPaused = true;
+                bgAudio.pause();
+                setMusicUI(false);
+            }
+        }
+
+        // Attempt autoplay on page load; if blocked, prompt and unlock on first gesture
+        function setupAutoplay() {
+            startSong(false).then((started) => {
+                if (!started) {
+                    showToast("Tap anywhere to play Song ♪", 6000);
+
+                    const unlockEvents = ['pointerdown', 'touchstart', 'click', 'keydown', 'scroll'];
+                    const unlockAudio = async () => {
+                        if (!userPaused && !isAudioPlaying && bgAudio.paused) {
+                            const ok = await startSong(true);
+                            if (ok) {
+                                unlockEvents.forEach(evt => document.removeEventListener(evt, unlockAudio));
+                            }
+                        }
+                    };
+
+                    unlockEvents.forEach(evt => {
+                        document.addEventListener(evt, unlockAudio, { passive: true });
+                    });
+                }
+            });
         }
 
         // 5. CANVAS PARTICLES & SPARKLES
@@ -683,10 +718,11 @@
         let width = canvas.width = window.innerWidth;
         let height = canvas.height = window.innerHeight;
 
-        window.addEventListener('resize', () => {
+        function resizeCanvas() {
             width = canvas.width = window.innerWidth;
             height = canvas.height = window.innerHeight;
-        });
+        }
+        window.addEventListener('resize', resizeCanvas);
 
         const particles = [];
         const particleCount = 38;
@@ -743,7 +779,9 @@
         }
 
         window.onload = function() {
+            resizeCanvas();
             initGoogleCalLink();
+            setupAutoplay();
         };
     </script>
 </body>
